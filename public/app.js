@@ -20,7 +20,7 @@
   const parseDay = (k) => { const [y, m, d] = k.split('-').map(Number); return new Date(y, m - 1, d); };
   const addDays = (k, n) => { const d = parseDay(k); d.setDate(d.getDate() + n); return dayKey(d); };
   const dayDiff = (a, b) => Math.round((parseDay(b) - parseDay(a)) / 86400000);
-  const img = (file, w) => `/.netlify/images?url=/img/${file}&w=${w}&fm=webp`;
+  const img = (file, w) => `/img/${file}`;
   const pick = (arr) => arr[Math.floor(Math.random() * arr.length)];
   const clamp = (n, a, b) => Math.min(b, Math.max(a, n));
   const fmtDate = (k, opts) => parseDay(k).toLocaleDateString('en-GB', opts);

@@ -6,9 +6,9 @@ const SHELL = [
   '/img/icon-192.png', '/img/icon-512.png', '/img/favicon.png', '/img/apple-touch-icon.png',
 ];
 const IMAGES = [
-  '/.netlify/images?url=/img/hero.png&w=520&fm=webp',
-  '/.netlify/images?url=/img/celebrate.png&w=480&fm=webp',
-  '/.netlify/images?url=/img/garden.png&w=800&fm=webp',
+  '/img/hero.png',
+  '/img/celebrate.png',
+  '/img/garden.png'
 ];
 
 self.addEventListener('install', (event) => {
