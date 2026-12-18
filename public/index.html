@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Dr Gree – MBBS Study Buddy</title>
+  <meta name="description" content="Greeshma's Little Doctor Diary – exam countdowns, Pomodoro study timer, progress garden, rewards and notes." />
+  <meta name="theme-color" content="#F7C6D9" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="Dr Gree" />
+  <link rel="manifest" href="/manifest.json" />
+  <link rel="icon" type="image/png" href="/img/favicon.png" />
+  <link rel="apple-touch-icon" href="/img/apple-touch-icon.png" />
+  <link rel="preload" href="/fonts/grandstander.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/nunito.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="app">
+    <main id="view" class="view" tabindex="-1" aria-live="polite"></main>
+
+    <button id="miniTimer" class="mini-timer" hidden data-go="#/timer" aria-label="Open study timer">
+      <span class="mini-dot"></span><span id="miniTimerText">25:00</span>
+    </button>
+
+    <nav class="tabbar" aria-label="Main">
+      <a href="#/home" data-tab="home"><svg viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg><span>Home</span></a>
+      <a href="#/exams" data-tab="exams"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span>Exams</span></a>
+      <a href="#/timer" data-tab="timer"><svg viewBox="0 0 24 24"><circle cx="12" cy="13.5" r="7.5"/><path d="M12 9.5v4l2.5 2M9.5 2.8h5"/></svg><span>Timer</span></a>
+      <a href="#/garden" data-tab="garden"><svg viewBox="0 0 24 24"><path d="M12 21v-8M12 13c0-4 3-6.5 7-6.5 0 4-3 6.5-7 6.5zM12 15c0-3.2-2.4-5.2-5.6-5.2 0 3.2 2.4 5.2 5.6 5.2z"/></svg><span>Garden</span></a>
+      <a href="#/more" data-tab="more"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>More</span></a>
+    </nav>
+  </div>
+
+  <div id="modalRoot"></div>
+  <div id="toastRoot" class="toast-root" aria-live="assertive"></div>
+
+  <noscript><p style="padding:2rem;text-align:center">Dr Gree needs JavaScript turned on to work.</p></noscript>
+  <script src="/data.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>

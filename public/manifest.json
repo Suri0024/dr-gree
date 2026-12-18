@@ -1,0 +1,23 @@
+{
+  "id": "/",
+  "name": "Dr Gree – MBBS Study Buddy",
+  "short_name": "Dr Gree",
+  "description": "Greeshma's Little Doctor Diary – exam countdowns, Pomodoro timer, progress garden and notes.",
+  "start_url": "/?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFF7F2",
+  "theme_color": "#F7C6D9",
+  "lang": "en-IN",
+  "categories": ["education", "productivity"],
+  "icons": [
+    { "src": "/img/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/img/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Start Study", "short_name": "Study", "url": "/#/timer/start", "icons": [{ "src": "/img/icon-192.png", "sizes": "192x192" }] },
+    { "name": "My Exams", "short_name": "Exams", "url": "/#/exams", "icons": [{ "src": "/img/icon-192.png", "sizes": "192x192" }] }
+  ]
+}
